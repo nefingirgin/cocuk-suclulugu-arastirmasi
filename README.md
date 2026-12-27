@@ -27,6 +27,11 @@ Bu proje, çocuk suçluluğunun nedenlerini, risk faktörlerini ve önleme strat
 
 Akademik makaleler, bilimsel araştırmalar ve uygun resmî istatistikler.
 
+### Google Colab
+
+[Google Colab çalışmasını açmak için tıklayın](COLAB_BAĞLANTIN)
+
+
 ## Proje Durumu
 
 Proje konusu belirlenmiş, UML diyagramları hazırlanmış ve TÜİK verileri kullanılarak Python ile veri analizi ve görselleştirme çalışmaları gerçekleştirilmiştir.
