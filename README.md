@@ -30,6 +30,30 @@ Akademik makaleler, bilimsel araştırmalar ve uygun resmî istatistikler.
 ### Google Colab
 
 [Google Colab çalışmasını açmak için tıklayın](https://colab.research.google.com/drive/1ytYKbb_LhcpM3SvHgGbdAh19xvKAWPeb?usp=sharing)
+## Çalıştırma
+
+1. Google Colab bağlantısını açın.
+2. Veri dosyalarını Colab ortamına yükleyin.
+3. Hücreleri sırayla çalıştırın.
+4. Grafiklerin ve analiz çıktılarının oluştuğunu kontrol edin.
+
+## Kullanılan Kütüphaneler
+
+- Python
+- Pandas
+- Matplotlib
+
+## Çıktı Dosyaları
+
+- `cocuk_suclulugu_grafigi.png`
+- `suc_turleri_karsilastirma.png`
+- `cocuk_suclulugu_analiz_verisi.csv`
+- `cocuk_suclulugu_suc_turleri_analiz.csv`
+
+## Sınırlılıklar
+
+Çalışma yalnızca 2024 ve 2025 yıllarını kapsamaktadır. Kullanılan veriler olay sayılarını göstermekte olup çocukların kesin olarak suç işlediğini kanıtlamamaktadır.
+
 
 
 
