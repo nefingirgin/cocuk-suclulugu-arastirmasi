@@ -29,7 +29,8 @@ Akademik makaleler, bilimsel araştırmalar ve uygun resmî istatistikler.
 
 ### Google Colab
 
-[Google Colab çalışmasını açmak için tıklayın](COLAB_BAĞLANTIN)
+[Google Colab çalışmasını açmak için tıklayın](https://colab.research.google.com/drive/1ytYKbb_LhcpM3SvHgGbdAh19xvKAWPeb?usp=sharing)
+
 
 
 ## Proje Durumu
